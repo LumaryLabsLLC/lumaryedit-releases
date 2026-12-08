@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Lumary Edit</title>
+    <item>
+      <title>Version 0.1.0</title>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Tue, 08 Dec 2026 15:42:31 +0000</pubDate>
+      <enclosure url="https://github.com/LumaryLabsLLC/lumaryedit-releases/releases/download/v0.1.0/LumaryEdit-0.1.0.dmg" sparkle:version="41" sparkle:edSignature="gWVRTmyuULt+6FXLRd9niFPC8k7ZKbR7mwdtX316lp2gVjHIUQGnpVnmxpzJte0GwOAl58TMDQInT73KdkiuCw==" length="39485339" type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
